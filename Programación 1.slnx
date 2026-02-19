@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Ejercicios Introductorios -1/">
+    <Project Path="3.Dígitos Primos/3. Dígitos Primos.csproj" />
+    <Project Path="4. Suma Par o Impar/4. Suma Par o Impar.csproj" />
+    <Project Path="5. Mayor Dígito y Posición/5. Mayor Dígito y Posición.csproj" />
+    <Project Path="6. Dígitos Múltiplos/6. Dígitos Múltiplos.csproj" />
+    <Project Path="7. El mayor (2 variables)/7. El mayor (2 variables).csproj" />
+    <Project Path="8. Determinación de número Capicúa/8. Determinación de número Capicúa.csproj" />
+    <Project Path="9. Comparación de igualdad entre dígitos internos/9. Comparación de igualdad entre dígitos internos.csproj" />
+    <Project Path="Suma de dígitos de un entero de dos cifras/1. Suma de dígitos de un entero de dos cifras.csproj" />
+    <Project Path="Verificador de Primos y Signo/2. Verificador de Primos y Signo.csproj" />
+  </Folder>
+</Solution>
